@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brick Blast — PixelPlay</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="game-page">
+    <div class="game-nav">
+      <a class="logo" href="../index.html">Pixel<span>Play</span></a>
+      <a class="back-link" href="../index.html#games">Back to games</a>
+    </div>
+    <section class="game-shell">
+      <div class="play-area"><canvas id="game" width="560" height="420"></canvas></div>
+      <aside class="game-info">
+        <p class="eyebrow">Arcade game</p>
+        <h1>Brick Blast</h1>
+        <p>Break every brick with the ball. Move the paddle and do not let the ball fall.</p>
+        <div class="stat-box">
+          <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+          <div class="stat"><span>Best</span><strong id="best">0</strong></div>
+        </div>
+        <p><strong>Controls:</strong> move mouse/finger or use ← → keys. Click or Space to launch.</p>
+        <p><strong>Sound:</strong> starts after your first click or key press.</p>
+        <button class="game-btn" id="restartBtn">Restart</button>
+      </aside>
+    </section>
+  </main>
+  <script src="brick-blast.js"></script>
+</body>
+</html>

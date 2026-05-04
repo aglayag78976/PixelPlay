@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake — PixelPlay</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="game-page">
+    <div class="game-nav">
+      <a class="logo" href="../index.html">Pixel<span>Play</span></a>
+      <a class="back-link" href="../index.html#games">Back to games</a>
+    </div>
+
+    <section class="game-shell">
+      <div class="play-area">
+        <canvas id="game" width="420" height="420"></canvas>
+      </div>
+
+      <aside class="game-info">
+        <p class="eyebrow">Arcade game</p>
+        <h1>Snake</h1>
+        <p>Eat apples, grow longer and avoid hitting the walls or your own body.</p>
+
+        <div class="stat-box">
+          <div class="stat">
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="stat">
+            <span>Best</span>
+            <strong id="best">0</strong>
+          </div>
+        </div>
+
+        <p><strong>Desktop:</strong> use arrow keys or WASD.</p>
+        <p><strong>Mobile:</strong> swipe on the game board.</p>
+        <p><strong>Sound:</strong> starts after your first click or key press.</p>
+        <button class="game-btn" id="restartBtn">Restart</button>
+      </aside>
+    </section>
+  </main>
+
+  <script src="snake.js"></script>
+</body>
+</html>

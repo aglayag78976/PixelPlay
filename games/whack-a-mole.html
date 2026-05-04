@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Whack-a-Mole — PixelPlay</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="game-page">
+    <div class="game-nav">
+      <a class="logo" href="../index.html">Pixel<span>Play</span></a>
+      <a class="back-link" href="../index.html#games">Back to games</a>
+    </div>
+    <section class="game-shell">
+      <div class="play-area"><div class="mole-wrap"><div class="mole-board" id="moleBoard"></div><p class="status-text" id="status">Hit the active mole!</p></div></div>
+      <aside class="game-info">
+        <p class="eyebrow">Reaction game</p>
+        <h1>Whack-a-Mole</h1>
+        <p>Hit the moles before they disappear. You have five lives, and the game gets faster.</p>
+        <div class="stat-box">
+          <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+          <div class="stat"><span>Lives</span><strong id="best">5</strong></div>
+        </div>
+        <p><strong>Controls:</strong> click or tap the moles.</p>
+        <p><strong>Sound:</strong> starts after your first click or key press.</p>
+        <button class="game-btn" id="restartBtn">Restart</button>
+      </aside>
+    </section>
+  </main>
+  <script src="whack-a-mole.js"></script>
+</body>
+</html>

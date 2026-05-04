@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crocodile Teeth — PixelPlay</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="game-page">
+    <div class="game-nav">
+      <a class="logo" href="../index.html">Pixel<span>Play</span></a>
+      <a class="back-link" href="../index.html#games">Back to games</a>
+    </div>
+
+    <section class="game-shell">
+      <div class="play-area">
+        <div class="crocodile-game">
+          <div class="crocodile-face" id="crocFace">
+            <div class="croc-eye left"></div>
+            <div class="croc-eye right"></div>
+            <div class="croc-mouth" id="mouth"></div>
+          </div>
+          <p class="croc-message" id="message">Choose a tooth carefully.</p>
+        </div>
+      </div>
+
+      <aside class="game-info">
+        <p class="eyebrow">Luck game</p>
+        <h1>Crocodile Teeth</h1>
+        <p>Click the teeth one by one. One random tooth is dangerous and closes the mouth.</p>
+
+        <div class="stat-box">
+          <div class="stat">
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="stat">
+            <span>Best</span>
+            <strong id="best">0</strong>
+          </div>
+        </div>
+
+        <p><strong>Controls:</strong> click or tap any tooth.</p>
+        <p><strong>Sound:</strong> starts after your first click or key press.</p>
+        <button class="game-btn" id="restartBtn">Restart</button>
+      </aside>
+    </section>
+  </main>
+
+  <script src="crocodile-teeth.js"></script>
+</body>
+</html>

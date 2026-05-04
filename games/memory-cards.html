@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Cards — PixelPlay</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="game-page">
+    <div class="game-nav">
+      <a class="logo" href="../index.html">Pixel<span>Play</span></a>
+      <a class="back-link" href="../index.html#games">Back to games</a>
+    </div>
+    <section class="game-shell">
+      <div class="play-area"><div class="memory-wrap"><div class="memory-board" id="memoryBoard"></div><p class="status-text" id="status">Find all pairs.</p></div></div>
+      <aside class="game-info">
+        <p class="eyebrow">Memory game</p>
+        <h1>Memory Cards</h1>
+        <p>Open two cards at a time and find all matching pairs.</p>
+        <div class="stat-box">
+          <div class="stat"><span>Moves</span><strong id="score">0</strong></div>
+          <div class="stat"><span>Pairs</span><strong id="best">0</strong></div>
+        </div>
+        <p><strong>Controls:</strong> click or tap cards to flip them.</p>
+        <p><strong>Sound:</strong> starts after your first click or key press.</p>
+        <button class="game-btn" id="restartBtn">Restart</button>
+      </aside>
+    </section>
+  </main>
+  <script src="memory-cards.js"></script>
+</body>
+</html>

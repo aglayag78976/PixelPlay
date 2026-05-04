@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic-Tac-Toe — PixelPlay</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="game-page">
+    <div class="game-nav">
+      <a class="logo" href="../index.html">Pixel<span>Play</span></a>
+      <a class="back-link" href="../index.html#games">Back to games</a>
+    </div>
+
+    <section class="game-shell">
+      <div class="play-area">
+        <div>
+          <div class="mode-panel">
+            <p>Choose game mode:</p>
+            <div class="mode-buttons">
+              <button class="mode-btn active" id="twoPlayersBtn">2 Players</button>
+              <button class="mode-btn" id="botBtn">Play vs Bot</button>
+            </div>
+          </div>
+
+          <div class="tic-board" id="board"></div>
+          <p class="status-text" id="status">Player X starts</p>
+        </div>
+      </div>
+
+      <aside class="game-info">
+        <p class="eyebrow">Classic game</p>
+        <h1>Tic-Tac-Toe</h1>
+        <p>Choose whether you want to play with a friend or against the computer.</p>
+
+        <div class="stat-box">
+          <div class="stat">
+            <span>Turn</span>
+            <strong id="turn">X</strong>
+          </div>
+          <div class="stat">
+            <span>Winner</span>
+            <strong id="winner">—</strong>
+          </div>
+        </div>
+
+        <p><strong>Sound:</strong> starts after your first click or key press.</p>
+        <button class="game-btn" id="restartBtn">New game</button>
+      </aside>
+    </section>
+  </main>
+
+  <script src="tic-tac-toe.js"></script>
+</body>
+</html>
